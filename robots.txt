@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gankadev-prog.github.io/NXbytes-Digital/sitemap.xml

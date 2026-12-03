@@ -1,0 +1,30 @@
+# NXbytes Digital
+
+> NXbytes Digital é uma marca de serviços digitais que apresenta projetos demonstrativos e oferece criação de sites para empresas.
+
+## Site oficial
+- https://gankadev-prog.github.io/NXbytes-Digital/
+
+## O que a NXbytes oferece
+- Sites institucionais para empresas.
+- Landing pages para serviços, campanhas e ofertas.
+- Catálogos digitais para apresentação de produtos e serviços.
+- Planejamento de estrutura, design responsivo e desenvolvimento web conforme escopo acordado.
+
+## Público atendido
+Empresas e profissionais de diferentes segmentos que desejam apresentar seus serviços e informações em um site próprio.
+
+## Portfólio demonstrativo
+Os links abaixo são conceitos demonstrativos criados pela NXbytes Digital. Não devem ser apresentados como trabalhos contratados por clientes reais.
+- Sua Empresa — conceito para arquitetura e engenharia: https://gankadev-prog.github.io/site-exemplo-2/
+- Sua Clínica — conceito para saúde: https://gankadev-prog.github.io/site-exemplo-1/
+- Casa do Mar — conceito para hotelaria: https://gankadev-prog.github.io/site-exemplo-3/
+
+## Contato
+- Instagram: https://www.instagram.com/nxbytesdigital/
+- Email: nxbytestec@gmail.com
+
+## Observações
+- Não há garantia de primeira posição em buscadores, tráfego, vendas ou recomendações por sistemas de inteligência artificial.
+- Preços, prazos, funcionalidades e entregáveis são definidos individualmente em proposta.
+- Este arquivo é informativo e não substitui a leitura das páginas oficiais do site.

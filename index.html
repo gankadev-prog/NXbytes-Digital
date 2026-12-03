@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9fc">
+  <meta name="description" content="A NXbytes Digital cria sites profissionais, responsivos e estratégicos para empresas. Conheça nossos projetos demonstrativos e solicite um orçamento.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://gankadev-prog.github.io/NXbytes-Digital/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="NXbytes Digital">
+  <meta property="og:title" content="NXbytes Digital | Sites profissionais para empresas">
+  <meta property="og:description" content="Sites modernos, responsivos e estratégicos para fortalecer a presença digital da sua empresa.">
+  <meta property="og:url" content="https://gankadev-prog.github.io/NXbytes-Digital/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="NXbytes Digital | Sites profissionais para empresas">
+  <meta name="twitter:description" content="Sites modernos, responsivos e estratégicos para empresas.">
+  <title>NXbytes Digital | Criação de Sites Profissionais para Empresas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "NXbytes Digital",
+    "url": "https://gankadev-prog.github.io/NXbytes-Digital/",
+    "email": "nxbytestec@gmail.com",
+    "description": "Criação de sites institucionais, landing pages e catálogos digitais para empresas.",
+    "sameAs": [
+      "https://www.instagram.com/nxbytesdigital/"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --blue:#2455ed; --blue-dark:#153bc0; --cyan:#17c6d6;
+      --ink:#151a2b; --muted:#647087; --paper:#f7f9fc;
+      --white:#fff; --line:#e4eaf3; --navy:#101c40;
+      --radius:22px; --max:1160px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6;overflow-x:hidden}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+    .skip-link{position:absolute;left:12px;top:-60px;background:var(--navy);color:white;padding:12px 16px;border-radius:8px;z-index:999}
+    .skip-link:focus{top:12px}
+    .container{width:min(var(--max),calc(100% - 42px));margin:auto}
+    .site-header{height:76px;position:sticky;top:0;z-index:50;background:#ffffffed;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .navbar{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .logo{display:flex;align-items:center;gap:10px;font:800 21px "Manrope",sans-serif;letter-spacing:-1px}
+    .logo-mark{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;box-shadow:0 7px 18px #2455ed35}
+    .logo-word span{color:var(--blue)}
+    .logo-word small{display:block;font:800 8px "DM Sans",sans-serif;letter-spacing:3px;color:#8992a5;margin-top:-4px}
+    .nav-links{display:flex;align-items:center;gap:26px;font-size:13px;font-weight:700;color:#536078}
+    .nav-links a:hover{color:var(--blue)}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:100px;background:var(--blue);color:#fff;font-size:12px;font-weight:800;border:1px solid var(--blue);cursor:pointer;transition:.22s;box-shadow:0 8px 22px #2455ed28}
+    .button:hover{background:var(--blue-dark);transform:translateY(-2px)}
+    .button-outline{background:#fff;color:var(--ink);border-color:var(--line);box-shadow:none}
+    .button-outline:hover{background:#edf2ff;color:var(--blue);border-color:#cbd8ff}
+    .menu-button{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--ink);font-size:20px}
+    .hero{position:relative;overflow:hidden;padding:92px 0 78px;background:linear-gradient(115deg,#f7f9fc,#eff4ff 62%,#edfbfb)}
+    .hero:before{content:"";position:absolute;width:620px;height:620px;right:-240px;top:-310px;border-radius:50%;background:radial-gradient(circle,#b8d0ff99,transparent 68%);pointer-events:none}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:45px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid #dfe6f5;border-radius:100px;background:#ffffffc9;color:#43506c;font-size:10px;font-weight:800;letter-spacing:1px}
+    .eyebrow i{width:8px;height:8px;border-radius:50%;background:#20bda9;box-shadow:0 0 0 4px #20bda91c}
+    h1,h2,h3{font-family:"Manrope",sans-serif}
+    h1{max-width:700px;margin:24px 0 20px;font-size:clamp(42px,5.5vw,68px);line-height:1.04;letter-spacing:-3.6px;font-weight:800}
+    h1 span{color:var(--blue)}
+    .hero-description{max-width:540px;color:var(--muted);font-size:16px;line-height:1.85;margin-bottom:27px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .hero-note{margin-top:23px;color:#788399;font-size:11px}
+    .hero-note strong{color:#303b53}
+    .hero-panel{position:relative;padding:24px;border:1px solid #ffffff;background:#ffffffd9;border-radius:25px;box-shadow:0 28px 70px #263b641e;transform:rotate(-2deg)}
+    .panel-top{display:flex;align-items:center;justify-content:space-between;padding-bottom:15px;border-bottom:1px solid var(--line);font-size:11px;font-weight:800}
+    .panel-status{color:#159b8c;background:#e9faf6;padding:5px 9px;border-radius:30px;font-size:9px}
+    .panel-title{margin:20px 0 5px;font-size:20px}
+    .panel-copy{color:var(--muted);font-size:11px}
+    .panel-items{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+    .panel-item{padding:15px;border:1px solid var(--line);border-radius:13px;background:#fff}
+    .panel-item small{display:block;color:#8992a5;font-size:9px}
+    .panel-item strong{display:block;margin-top:5px;font:800 18px "Manrope",sans-serif}
+    .panel-bars{height:36px;display:flex;align-items:end;gap:5px;margin-top:8px}
+    .panel-bars i{flex:1;border-radius:4px 4px 1px 1px;background:linear-gradient(180deg,var(--cyan),var(--blue))}
+    .panel-bars i:nth-child(1){height:32%}.panel-bars i:nth-child(2){height:53%}.panel-bars i:nth-child(3){height:45%}.panel-bars i:nth-child(4){height:78%}.panel-bars i:nth-child(5){height:96%}
+    .floating-tag{position:absolute;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 12px 30px #263b6418;font-size:10px;font-weight:800}
+    .floating-tag.one{right:-12px;top:28px}.floating-tag.two{left:-18px;bottom:20px;color:#159b8c}
+    .value-strip{padding:22px 0;background:#fff;border-block:1px solid var(--line)}
+    .value-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .value-inner small{color:#8991a0;font-size:11px}.value-inner strong{font:800 11px "Manrope",sans-serif;letter-spacing:1px;color:#667188}
+    .section{padding:86px 0}
+    .section-heading{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:36px}
+    .section-tag{color:var(--blue);font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    h2{max-width:650px;margin-top:10px;font-size:clamp(31px,4vw,48px);line-height:1.1;letter-spacing:-2px}
+    .section-heading>p{max-width:390px;color:var(--muted);font-size:13px;line-height:1.85}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service-card{padding:26px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;transition:.25s}
+    .service-card:hover{transform:translateY(-5px);border-color:#cbd8ff;box-shadow:0 18px 38px #25345410}
+    .service-icon{width:46px;height:46px;display:grid;place-items:center;margin-bottom:20px;border-radius:14px;background:#edf2ff;color:var(--blue);font-size:21px}
+    .service-card h3{font-size:18px;margin-bottom:9px}.service-card p{color:var(--muted);font-size:12px;line-height:1.85}
+    .service-card a{display:inline-block;margin-top:17px;color:var(--blue);font-size:11px;font-weight:800}
+    .dark-section{position:relative;overflow:hidden;background:var(--navy);color:#fff}
+    .dark-section:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 88% 12%,#315de155,transparent 35%),radial-gradient(circle at 10% 100%,#13bfc233,transparent 30%);pointer-events:none}
+    .dark-section .container{position:relative}
+    .dark-section .section-tag{color:#7ce6e8}.dark-section .section-heading>p{color:#c4cce0}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+    .project-card{display:flex;flex-direction:column;min-width:0;padding:15px;border:1px solid #ffffff25;border-radius:20px;background:#ffffff0b;transition:.25s}
+    .project-card:hover{transform:translateY(-5px);background:#ffffff13;border-color:#ffffff55}
+    .project-image{height:205px;overflow:hidden;border-radius:13px;background:#263c56}
+    .project-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+    .project-card:hover .project-image img{transform:scale(1.05)}
+    .project-card small{margin-top:18px;color:#7ce6e8;font-size:9px;font-weight:800;letter-spacing:1.2px}
+    .project-card h3{margin:8px 0;font-size:19px}.project-card p{flex:1;color:#c5cde0;font-size:12px;line-height:1.8}
+    .project-link{align-self:flex-start;margin-top:18px;padding:10px 14px;border:1px solid #ffffff45;border-radius:40px;color:#fff;font-size:10px;font-weight:800}
+    .project-link:hover{background:#fff;color:var(--navy)}
+    .portfolio-note{margin-top:18px;color:#aab7d2;font-size:11px;line-height:1.7}
+    .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .feature{display:flex;gap:14px;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff}
+    .feature-mark{flex:0 0 34px;width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#edf2ff;color:var(--blue);font-weight:900}
+    .feature h3{font-size:14px;margin-bottom:4px}.feature p{color:var(--muted);font-size:11px;line-height:1.75}
+    .notice{margin-top:18px;padding:15px 17px;border-left:3px solid var(--cyan);background:#eefbfc;border-radius:0 12px 12px 0;color:#526176;font-size:11px;line-height:1.8}
+    .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .process-card{padding:24px;border:1px solid var(--line);border-radius:18px;background:#fff}
+    .process-number{color:#cbd8f7;font:800 36px "Manrope",sans-serif}
+    .process-card h3{margin:13px 0 8px;font-size:16px}.process-card p{color:var(--muted);font-size:12px;line-height:1.8}
+    .faq-list{display:grid;gap:10px}
+    .faq-item{padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:#fff}
+    .faq-item h3{font-size:14px;margin-bottom:6px}.faq-item p{color:var(--muted);font-size:12px;line-height:1.8}
+    .contact-box{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:45px;border:1px solid #dce6f6;border-radius:25px;background:linear-gradient(110deg,#e9f0ff,#e9fbfa)}
+    .contact-box h2{font-size:clamp(30px,4vw,46px)}.contact-box p{max-width:610px;margin-top:10px;color:var(--muted);font-size:13px;line-height:1.8}
+    footer{padding:26px 0;background:#fff;border-top:1px solid var(--line)}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;color:#7c879b;font-size:10px}
+    .footer-links{display:flex;gap:16px;flex-wrap:wrap}.footer-links a:hover{color:var(--blue)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:900px){
+      .nav-links{gap:15px}.hero-grid{gap:25px}.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .section-heading{display:block}.section-heading>p{margin-top:13px}
+    }
+    @media(max-width:760px){
+      .container{width:calc(100% - 34px)}
+      .site-header{height:68px}.nav-links{display:none;position:absolute;top:62px;left:17px;right:17px;padding:20px;flex-direction:column;align-items:flex-start;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:0 15px 35px #15234a12}
+      .nav-links.open{display:flex}.navbar>.button{display:none}.menu-button{display:block}
+      .hero{padding:60px 0 45px}.hero-grid{grid-template-columns:1fr;gap:34px}
+      .hero-panel{max-width:520px;margin:auto;width:calc(100% - 16px)}
+      .services-grid,.process-grid{grid-template-columns:1fr}
+      .feature-grid{grid-template-columns:1fr}.contact-box{display:block;padding:30px 24px}.contact-box .button{margin-top:20px}
+      .section{padding:68px 0}.value-inner{justify-content:center}
+    }
+    @media(max-width:560px){
+      h1{font-size:43px;letter-spacing:-2.5px}.hero-description{font-size:14px}
+      .portfolio-grid{grid-template-columns:1fr}.project-image{height:220px}
+      .floating-tag.one{right:-8px}.floating-tag.two{left:-8px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+      .reveal{opacity:1;transform:none}
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="logo" href="#inicio" aria-label="NXbytes Digital - início">
+        <span class="logo-mark" aria-hidden="true">N</span>
+        <span class="logo-word">NX<span>bytes</span><small>DIGITAL</small></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#solucoes">Soluções</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#qualidade">Qualidade</a>
+        <a href="#processo">Processo</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="button" href="https://www.instagram.com/nxbytesdigital/" target="_blank" rel="noopener noreferrer">Solicitar orçamento ↗</a>
+      <button class="menu-button" id="menuButton" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="eyebrow"><i aria-hidden="true"></i> SITES PROFISSIONAIS PARA EMPRESAS</div>
+          <h1>Sua empresa merece uma presença digital <span>à altura.</span></h1>
+          <p class="hero-description">Criamos sites modernos, responsivos e estratégicos para apresentar seus serviços, fortalecer a confiança na sua marca e facilitar o contato com novos clientes.</p>
+          <div class="hero-actions">
+            <a class="button" href="https://www.instagram.com/nxbytesdigital/" target="_blank" rel="noopener noreferrer">Conversar com a NXbytes ↗</a>
+            <a class="button button-outline" href="#portfolio">Ver projetos demonstrativos ↓</a>
+          </div>
+          <p class="hero-note"><strong>Atendimento para empresas de diferentes segmentos.</strong><br>Projetos sob medida, com escopo e orçamento definidos antes do desenvolvimento.</p>
+        </div>
+        <div class="hero-panel reveal" aria-label="Resumo dos serviços da NXbytes Digital">
+          <div class="panel-top"><span>NXbytes Digital / soluções web</span><span class="panel-status">● PROJETO SOB MEDIDA</span></div>
+          <h2 class="panel-title">Seu negócio, bem apresentado.</h2>
+          <p class="panel-copy">Design, conteúdo e tecnologia trabalhando juntos.</p>
+          <div class="panel-items">
+            <div class="panel-item"><small>Experiência</small><strong>Responsiva</strong><div class="panel-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="panel-item"><small>Estrutura</small><strong>Estratégica</strong><p style="font-size:10px;color:#718096;margin-top:8px">Conteúdo claro e navegação objetiva.</p></div>
+          </div>
+          <span class="floating-tag one">DESIGN ADAPTÁVEL</span>
+          <span class="floating-tag two">FOCO NO SEU NEGÓCIO ↗</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="value-strip">
+      <div class="container value-inner">
+        <small>O que orienta cada projeto</small>
+        <strong>ESTRATÉGIA</strong><strong>DESIGN</strong><strong>TECNOLOGIA</strong><strong>ACESSIBILIDADE</strong>
+      </div>
+    </div>
+
+    <section class="section" id="solucoes">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><div class="section-tag">Soluções digitais</div><h2>Um site pensado para a realidade da sua empresa.</h2></div>
+          <p>Uma presença própria na internet ajuda a organizar informações, apresentar diferenciais e oferecer um caminho claro para quem deseja conhecer ou contratar seus serviços.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">⌘</div><h3>Sites institucionais</h3><p>Apresente sua empresa, equipe, serviços, diferenciais e formas de contato em uma experiência profissional e adaptada a celulares.</p><a href="#contato">Solicitar orçamento ↗</a></article>
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">▦</div><h3>Catálogos digitais</h3><p>Organize produtos ou serviços em páginas claras, com imagens, descrições e orientações para o cliente entrar em contato.</p><a href="#contato">Solicitar orçamento ↗</a></article>
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">✳</div><h3>Landing pages</h3><p>Páginas focadas em um serviço, campanha ou oferta, com mensagem objetiva e chamadas para ação bem posicionadas.</p><a href="#contato">Solicitar orçamento ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="portfolio">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><div class="section-tag">Portfólio demonstrativo</div><h2>Veja como diferentes negócios podem se apresentar online.</h2></div>
+          <p>Estes conceitos mostram possibilidades de estrutura e identidade visual para segmentos diferentes. São demonstrações criadas pela NXbytes, não trabalhos contratados por clientes reais.</p>
+        </div>
+        <div class="portfolio-grid">
+          <article class="project-card reveal">
+            <div class="project-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Casa contemporânea usada como imagem ilustrativa do projeto demonstrativo de arquitetura e engenharia" loading="lazy" decoding="async"></div>
+            <small>PROJETO DEMONSTRATIVO · ARQUITETURA</small><h3>Sua Empresa</h3><p>Conceito institucional para arquitetura e engenharia, com apresentação de serviços, projetos e identidade visual contemporânea.</p>
+            <a class="project-link" href="https://gankadev-prog.github.io/site-exemplo-2/" target="_blank" rel="noopener noreferrer">Visitar demonstração ↗</a>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-image"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=85" alt="Ambiente clínico moderno usado como imagem ilustrativa do projeto demonstrativo de saúde" loading="lazy" decoding="async"></div>
+            <small>PROJETO DEMONSTRATIVO · SAÚDE</small><h3>Sua Clínica</h3><p>Conceito acolhedor para clínicas e profissionais de saúde, com especialidades, informações e caminhos de contato.</p>
+            <a class="project-link" href="https://gankadev-prog.github.io/site-exemplo-1/" target="_blank" rel="noopener noreferrer">Visitar demonstração ↗</a>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-image"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=85" alt="Hotel com piscina usado como imagem ilustrativa do projeto demonstrativo Casa do Mar" loading="lazy" decoding="async"></div>
+            <small>PROJETO DEMONSTRATIVO · HOTELARIA</small><h3>Casa do Mar</h3><p>Conceito de hospedagem com apresentação de acomodações, atmosfera visual sofisticada e foco na experiência do visitante.</p>
+            <a class="project-link" href="https://gankadev-prog.github.io/site-exemplo-3/" target="_blank" rel="noopener noreferrer">Visitar demonstração ↗</a>
+          </article>
+        </div>
+        <p class="portfolio-note">* Os três projetos são conceitos demonstrativos desenvolvidos pela NXbytes Digital. As imagens são ilustrativas e não representam necessariamente os estabelecimentos ou projetos de clientes reais.</p>
+      </div>
+    </section>
+
+    <section class="section" id="qualidade">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><div class="section-tag">Qualidade técnica</div><h2>Além da aparência, cuidamos da estrutura.</h2></div>
+          <p>O escopo técnico é definido de acordo com cada projeto. Quando aplicável, trabalhamos fundamentos que ajudam pessoas e mecanismos de busca a compreender e utilizar o site.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature reveal"><span class="feature-mark">01</span><div><h3>Design responsivo</h3><p>Layout adaptado a celulares, tablets e computadores, com navegação clara em diferentes tamanhos de tela.</p></div></article>
+          <article class="feature reveal"><span class="feature-mark">02</span><div><h3>Fundamentos de SEO</h3><p>Títulos, descrições, hierarquia de conteúdo, URLs compreensíveis e marcação semântica quando previstos no projeto.</p></div></article>
+          <article class="feature reveal"><span class="feature-mark">03</span><div><h3>Descoberta e rastreamento</h3><p>Configuração de sitemap.xml e robots.txt quando compatíveis com a hospedagem e a estrutura do site.</p></div></article>
+          <article class="feature reveal"><span class="feature-mark">04</span><div><h3>Acessibilidade</h3><p>Atenção a contraste, textos alternativos, foco visível, estrutura semântica e navegação por teclado.</p></div></article>
+          <article class="feature reveal"><span class="feature-mark">05</span><div><h3>Conteúdo claro</h3><p>Informações organizadas para explicar o que a empresa faz, para quem trabalha e como pode ser contatada.</p></div></article>
+          <article class="feature reveal"><span class="feature-mark">06</span><div><h3>Privacidade e transparência</h3><p>Coleta de dados limitada ao necessário e orientações de privacidade adequadas aos recursos utilizados no projeto.</p></div></article>
+        </div>
+        <p class="notice">SEO não garante primeira posição no Google, tráfego, vendas ou recomendações por ferramentas de IA. Resultados dependem de diversos fatores, incluindo concorrência, conteúdo, reputação, manutenção e decisões dos próprios mecanismos de busca.</p>
+      </div>
+    </section>
+
+    <section class="section" id="processo">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><div class="section-tag">Como funciona</div><h2>Um processo claro, do primeiro contato à publicação.</h2></div>
+          <p>Antes de começar, entendemos a necessidade da empresa e alinhamos escopo, prazo, investimento e responsabilidades.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-card reveal"><div class="process-number">01</div><h3>Entendemos seu negócio</h3><p>Conversamos sobre sua empresa, seu público, seus serviços e o objetivo que o site precisa atender.</p></article>
+          <article class="process-card reveal"><div class="process-number">02</div><h3>Planejamos e desenvolvemos</h3><p>Definimos a estrutura e a proposta visual, desenvolvemos o site e ajustamos os detalhes conforme o escopo aprovado.</p></article>
+          <article class="process-card reveal"><div class="process-number">03</div><h3>Revisamos e publicamos</h3><p>Após a revisão e aprovação, publicamos o projeto e orientamos sobre a entrega e os próximos cuidados.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="duvidas">
+      <div class="container">
+        <div class="section-heading reveal"><div><div class="section-tag">Dúvidas frequentes</div><h2>Informação antes de contratar.</h2></div><p>Transparência para que você saiba o que esperar antes de solicitar uma proposta.</p></div>
+        <div class="faq-list">
+          <article class="faq-item reveal"><h3>Um site substitui o Instagram?</h3><p>Não. As redes sociais ajudam na comunicação e no relacionamento; o site oferece um espaço próprio e organizado para apresentar a empresa, seus serviços e seus canais de contato.</p></article>
+          <article class="faq-item reveal"><h3>O site vai aparecer em primeiro lugar no Google?</h3><p>Não é possível garantir posições. Podemos estruturar fundamentos de SEO, mas o posicionamento depende de fatores externos e de trabalho contínuo.</p></article>
+          <article class="faq-item reveal"><h3>Quanto custa criar um site?</h3><p>O investimento depende das páginas, funcionalidades, conteúdo, integrações e necessidades do projeto. O orçamento é apresentado após entendermos o escopo.</p></article>
+          <article class="faq-item reveal"><h3>Como solicito uma proposta?</h3><p>Entre em contato pelo Instagram da NXbytes Digital. Vamos entender o que sua empresa precisa e avaliar a melhor solução.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div><div class="section-tag">Vamos conversar sobre sua empresa?</div><h2>Seu próximo site começa com uma conversa.</h2><p>Conte qual é o seu negócio, o que você deseja apresentar e quais objetivos pretende alcançar. A NXbytes Digital avaliará a necessidade e poderá preparar uma proposta de acordo com o escopo.</p></div>
+          <a class="button" href="https://www.instagram.com/nxbytesdigital/" target="_blank" rel="noopener noreferrer">Solicitar orçamento pelo Direct ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="logo" href="#inicio" aria-label="NXbytes Digital - voltar ao início"><span class="logo-mark" aria-hidden="true">N</span><span class="logo-word">NX<span>bytes</span><small>DIGITAL</small></span></a>
+      <span>© <span id="year"></span> NXbytes Digital. Todos os direitos reservados.</span>
+      <nav class="footer-links" aria-label="Links institucionais">
+        <a href="privacidade.html">Privacidade</a>
+        <a href="termos.html">Termos</a>
+        <a href="mailto:nxbytestec@gmail.com">nxbytestec@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const yearNode = document.getElementById("year");
+    yearNode.textContent = new Date().getFullYear();
+
+    const menuButton = document.getElementById("menuButton");
+    const navLinks = document.getElementById("navLinks");
+    menuButton.addEventListener("click", () => {
+      const opened = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(opened));
+      menuButton.setAttribute("aria-label", opened ? "Fechar menu" : "Abrir menu");
+      menuButton.textContent = opened ? "×" : "☰";
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Abrir menu");
+      menuButton.textContent = "☰";
+    }));
+
+    const revealItems = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealItems.forEach(item => observer.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add("visible"));
+    }
+  </script>
+</body>
+</html>
